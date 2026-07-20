@@ -1,12 +1,12 @@
-"""String utilities with intentional issues."""
+"""String utilities with fixes."""
 
 def reverse(s):
     """Reverse a string."""
     return s[::-1]
 
 def count_vowels(s):
-    """Count vowels in a string. Bug: doesn't handle uppercase."""
-    vowels = 'aeiou'
+    """Count vowels in a string. Fixed: handles uppercase."""
+    vowels = 'aeiouAEIOU'
     return sum(1 for c in s if c in vowels)
 
 def is_palindrome(s):
